@@ -1,0 +1,6 @@
+expected,predicted,lighting_condition
+open_palm,open_palm,bright
+fist,fist,bright
+fist,neutral,dim
+swipe_right,swipe_right,dim
+neutral,neutral,bright

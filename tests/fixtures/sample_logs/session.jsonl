@@ -1,0 +1,5 @@
+{"schema_version":1,"session_id":"sample","timestamp":"2026-08-03T19:41:20.000Z","monotonic_elapsed":0.0,"event_type":"session_start","frame_id":null,"state":"idle","payload":{}}
+{"schema_version":1,"session_id":"sample","timestamp":"2026-08-03T19:41:21.000Z","monotonic_elapsed":1.0,"event_type":"state_transition","frame_id":10,"state":"wake_hold","payload":{"before":"idle","after":"wake_hold","reason":"open palm detected"}}
+{"schema_version":1,"session_id":"sample","timestamp":"2026-08-03T19:41:22.000Z","monotonic_elapsed":2.0,"event_type":"command_sent","frame_id":20,"state":"waiting_for_ack","payload":{"id":1,"target":"lamp","command":"POWER_TOGGLE","gesture":"fist"}}
+{"schema_version":1,"session_id":"sample","timestamp":"2026-08-03T19:41:22.050Z","monotonic_elapsed":2.05,"event_type":"ack_received","frame_id":21,"state":"cooldown","payload":{"id":1,"status":"ok"}}
+{"schema_version":1,"session_id":"sample","timestamp":"2026-08-03T19:41:23.000Z","monotonic_elapsed":3.0,"event_type":"session_end","frame_id":null,"state":"idle","payload":{}}

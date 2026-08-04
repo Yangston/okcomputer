@@ -1,0 +1,3 @@
+extends: app.example.yaml
+interaction:
+  selection_mode: zone

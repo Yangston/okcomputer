@@ -1,0 +1,6 @@
+extends: app.example.yaml
+serial:
+  port: COM3
+  auto_discover: false
+  baud_rate: 115200
+  retries: 0

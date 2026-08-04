@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gesture-controlled-room"
+version = "0.1.0"
+description = "Safe, local gesture-to-ESP32 room control host"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+dependencies = [
+  "matplotlib>=3.9,<4",
+  "mediapipe>=0.10.14,<0.11",
+  "numpy>=1.26,<3",
+  "opencv-contrib-python>=4.10,<6",
+  "pandas>=2.2,<3",
+  "pyserial>=3.5,<4",
+  "PyYAML>=6.0,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.11,<2",
+  "pytest>=8.3,<9",
+  "pytest-cov>=5,<7",
+  "ruff>=0.6,<1",
+  "types-PyYAML>=6.0,<7",
+  "pandas-stubs>=2.2,<3",
+]
+
+[project.scripts]
+gesture-room = "gesture_room.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gesture_room"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["gesture_room"]
+ignore_missing_imports = true
+warn_unused_ignores = false
+
+[tool.coverage.run]
+source = ["gesture_room"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

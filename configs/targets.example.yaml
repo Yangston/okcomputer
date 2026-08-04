@@ -1,0 +1,9 @@
+targets:
+  lamp:
+    display_name: Desk Lamp
+    polygon: [[0.05, 0.20], [0.30, 0.20], [0.30, 0.80], [0.05, 0.80]]
+    enabled: true
+  fan:
+    display_name: Fan
+    polygon: [[0.68, 0.18], [0.95, 0.18], [0.95, 0.82], [0.68, 0.82]]
+    enabled: true

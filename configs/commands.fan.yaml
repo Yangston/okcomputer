@@ -1,0 +1,5 @@
+targets:
+  fan:
+    fist: POWER_TOGGLE
+    swipe_right: FAN_UP
+    swipe_left: FAN_DOWN

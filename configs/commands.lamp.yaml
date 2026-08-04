@@ -1,0 +1,5 @@
+targets:
+  lamp:
+    fist: POWER_TOGGLE
+    swipe_right: BRIGHTNESS_UP
+    swipe_left: BRIGHTNESS_DOWN

@@ -1,0 +1,5 @@
+targets:
+  fan:
+    display_name: Fan
+    polygon: [[0.66, 0.18], [0.95, 0.18], [0.95, 0.84], [0.66, 0.84]]
+    enabled: true

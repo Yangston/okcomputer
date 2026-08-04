@@ -1,0 +1,6 @@
+{"schema_version":1,"session_id":"samples","timestamp":"2026-08-03T19:00:00Z","monotonic_elapsed":0,"event_type":"sample","frame_id":null,"state":"idle","payload":{"scenario":"success","ack_status":"ok"}}
+{"schema_version":1,"session_id":"samples","timestamp":"2026-08-03T19:00:01Z","monotonic_elapsed":1,"event_type":"timeout","frame_id":1,"state":"cooldown","payload":{"scenario":"ack_timeout","failure_code":"timeout"}}
+{"schema_version":1,"session_id":"samples","timestamp":"2026-08-03T19:00:02Z","monotonic_elapsed":2,"event_type":"cancellation","frame_id":2,"state":"idle","payload":{"scenario":"user_cancellation","failure_code":"cancelled"}}
+{"schema_version":1,"session_id":"samples","timestamp":"2026-08-03T19:00:03Z","monotonic_elapsed":3,"event_type":"warning","frame_id":3,"state":"pointing","payload":{"scenario":"wrong_target_ambiguity","failure_code":"target"}}
+{"schema_version":1,"session_id":"samples","timestamp":"2026-08-03T19:00:04Z","monotonic_elapsed":4,"event_type":"command_rejected","frame_id":4,"state":"waiting_for_neutral","payload":{"scenario":"gesture_rejection","failure_code":"gesture"}}
+{"schema_version":1,"session_id":"samples","timestamp":"2026-08-03T19:00:05Z","monotonic_elapsed":5,"event_type":"recoverable_error","frame_id":5,"state":"cooldown","payload":{"scenario":"mock_transport_failure","failure_code":"transport"}}

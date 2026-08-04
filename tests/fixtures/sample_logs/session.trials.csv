@@ -1,0 +1,2 @@
+session_id,trial_id,timestamp,frame_id,target,target_score,gesture,gesture_confidence,state_before,state_after,command_id,command,transport,sent,ack_status,latency_ms,frame_to_command_ms,end_to_end_ms,observed_success,failure_code,notes,camera_condition,lighting_condition,distance_m,angle_deg
+sample,trial-1,2026-08-03T19:41:22.000Z,20,lamp,0.95,fist,0.93,action,waiting_for_ack,1,POWER_TOGGLE,mock,True,ok,50.0,22.0,72.0,,none,,,,,

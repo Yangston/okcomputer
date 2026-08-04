@@ -1,0 +1,5 @@
+targets:
+  lamp:
+    display_name: Desk Lamp
+    polygon: [[0.08, 0.20], [0.34, 0.20], [0.34, 0.82], [0.08, 0.82]]
+    enabled: true

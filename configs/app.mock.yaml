@@ -1,0 +1,4 @@
+extends: app.example.yaml
+runtime:
+  mock_ack_delay_seconds: 0.05
+  commands_enabled_on_startup: false
